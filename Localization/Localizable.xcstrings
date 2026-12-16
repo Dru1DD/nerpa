@@ -2,7 +2,6 @@
   "sourceLanguage" : "en",
   "strings" : {
     "—" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -29,9 +28,6 @@
           }
         }
       }
-    },
-    "%@" : {
-
     },
     "%@ · %@" : {
       "shouldTranslate" : false
@@ -98,18 +94,7 @@
         }
       }
     },
-    "%@ / %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@ / %2$@"
-          }
-        }
-      }
-    },
     "%@ / %@ kcal" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -166,7 +151,6 @@
       }
     },
     "%@ %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -229,7 +213,6 @@
       }
     },
     "%@ kcal more in Apple Health from other apps" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -286,7 +269,6 @@
       }
     },
     "%@ L / day" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -315,7 +297,6 @@
       }
     },
     "%@ liters" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -372,7 +353,6 @@
       }
     },
     "%@ ml more in Apple Health from other apps" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -401,7 +381,6 @@
       }
     },
     "%@ of %@ liters, %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -458,7 +437,6 @@
       }
     },
     "%@, %@ of goal" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -486,11 +464,7 @@
         }
       }
     },
-    "%@×" : {
-
-    },
     "%lld" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -519,7 +493,6 @@
       }
     },
     "%lld · %@ ml" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -554,7 +527,6 @@
       }
     },
     "%lld / %lld" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -589,7 +561,6 @@
       }
     },
     "%lld / %lld taken" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -618,7 +589,6 @@
       }
     },
     "%lld drinks · %@ ml left" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -653,7 +623,6 @@
       }
     },
     "%lld h" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -682,7 +651,6 @@
       }
     },
     "%lld min" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -711,7 +679,6 @@
       }
     },
     "%lld of %lld doses" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -746,7 +713,6 @@
       }
     },
     "%lld of %lld taken" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -775,7 +741,6 @@
       }
     },
     "%lld of %lld taken, next %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -934,7 +899,6 @@
       }
     },
     "%lld/%lld" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -969,7 +933,6 @@
       }
     },
     "%lld×" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -997,11 +960,7 @@
         }
       }
     },
-    "+%@" : {
-
-    },
     "+%@ kcal" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1030,7 +989,6 @@
       }
     },
     "+%@ ml" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1059,7 +1017,6 @@
       }
     },
     "+%@ ml · %@ kcal" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1088,7 +1045,6 @@
       }
     },
     "+%lld" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1117,7 +1073,6 @@
       }
     },
     "+%lld ml" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1146,7 +1101,6 @@
       }
     },
     "≈ %@ kcal" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1203,7 +1157,6 @@
       }
     },
     "💊 %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1232,7 +1185,6 @@
       }
     },
     "💧 Time for a drink" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1261,7 +1213,6 @@
       }
     },
     "A quick sip keeps you on track." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1290,7 +1241,6 @@
       }
     },
     "Add" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1319,7 +1269,6 @@
       }
     },
     "Add %@, %@ kilocalories" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1348,7 +1297,6 @@
       }
     },
     "Add %@, %@ milliliters" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1377,7 +1325,6 @@
       }
     },
     "Add %lld kilocalories" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1406,7 +1353,6 @@
       }
     },
     "Add %lld milliliters" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1435,7 +1381,6 @@
       }
     },
     "Add %lld milliliters of water" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1464,7 +1409,6 @@
       }
     },
     "Add a medication reminder" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1521,7 +1465,6 @@
       }
     },
     "Add Amount" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1550,7 +1493,6 @@
       }
     },
     "Add another" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1579,7 +1521,6 @@
       }
     },
     "Add Drink" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1608,7 +1549,6 @@
       }
     },
     "Add Food" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1637,7 +1577,6 @@
       }
     },
     "Add medication" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1666,7 +1605,6 @@
       }
     },
     "Add Medication" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1695,7 +1633,6 @@
       }
     },
     "Add Time" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1724,7 +1661,6 @@
       }
     },
     "Add your first medication" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1753,7 +1689,6 @@
       }
     },
     "Added %@ kcal" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1782,7 +1717,6 @@
       }
     },
     "Added %@ ml · %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1839,7 +1773,6 @@
       }
     },
     "All done for today" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1868,7 +1801,6 @@
       }
     },
     "Also remove from Apple Health" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1903,7 +1835,6 @@
       }
     },
     "Amount" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1932,7 +1863,6 @@
       }
     },
     "Amount (ml)" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2045,7 +1975,6 @@
       }
     },
     "Average" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2074,7 +2003,6 @@
       }
     },
     "Back" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2103,7 +2031,6 @@
       }
     },
     "Beverages" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2138,7 +2065,6 @@
       }
     },
     "Break from" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2167,7 +2093,6 @@
       }
     },
     "Break until" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2224,7 +2149,6 @@
       }
     },
     "Calendar" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2253,7 +2177,6 @@
       }
     },
     "Calorie Presets" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2282,7 +2205,6 @@
       }
     },
     "Calories" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2311,7 +2233,6 @@
       }
     },
     "Calories (kcal)" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2340,7 +2261,6 @@
       }
     },
     "Can't Save Amount" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2369,7 +2289,6 @@
       }
     },
     "Cancel" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2404,7 +2323,6 @@
       }
     },
     "Choose drink" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2489,7 +2407,6 @@
       }
     },
     "Connected" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2518,7 +2435,6 @@
       }
     },
     "Connected to Apple Health" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2547,7 +2463,6 @@
       }
     },
     "Continue" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2582,7 +2497,6 @@
       }
     },
     "Custom amount" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2611,7 +2525,6 @@
       }
     },
     "Daily Goals" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2640,7 +2553,6 @@
       }
     },
     "Daily water goal" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2669,7 +2581,6 @@
       }
     },
     "Dashboard" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2738,7 +2649,6 @@
       }
     },
     "Date" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2767,7 +2677,6 @@
       }
     },
     "Day" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2796,7 +2705,6 @@
       }
     },
     "Days" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2825,7 +2733,6 @@
       }
     },
     "Delete" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2860,7 +2767,6 @@
       }
     },
     "Delete All Data" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2895,7 +2801,6 @@
       }
     },
     "Deleted %@ kcal" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2924,7 +2829,6 @@
       }
     },
     "Deleted %@ ml · %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2959,7 +2863,6 @@
       }
     },
     "Dose" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -2988,7 +2891,6 @@
       }
     },
     "Dose amount" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3017,7 +2919,6 @@
       }
     },
     "Dose reminders with Taken, Snooze and Skip" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3046,7 +2947,6 @@
       }
     },
     "Dose taken" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3075,7 +2975,6 @@
       }
     },
     "Dose unit" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3104,7 +3003,6 @@
       }
     },
     "Doses taken today and the next reminder." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3133,7 +3031,6 @@
       }
     },
     "Drink" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3162,7 +3059,6 @@
       }
     },
     "Drink logged" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3191,7 +3087,6 @@
       }
     },
     "Drinks" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3220,7 +3115,6 @@
       }
     },
     "Edit Amount" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3249,7 +3143,6 @@
       }
     },
     "Edit Drink" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3278,7 +3171,6 @@
       }
     },
     "Edit Food" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3307,7 +3199,6 @@
       }
     },
     "Edit Medication" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3336,7 +3227,6 @@
       }
     },
     "Edit quick-add amount, %lld milliliters" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3365,7 +3255,6 @@
       }
     },
     "Enter an amount from %lld to %lld ml." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3394,7 +3283,6 @@
       }
     },
     "Every" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3429,7 +3317,6 @@
       }
     },
     "Every %lld h" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "variations" : {
@@ -3542,7 +3429,6 @@
       }
     },
     "Every day" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3571,7 +3457,6 @@
       }
     },
     "Example notification: %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3600,7 +3485,6 @@
       }
     },
     "Example Today widget" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3657,7 +3541,6 @@
       }
     },
     "Export Data" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3692,7 +3575,6 @@
       }
     },
     "Fine-tune" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3721,7 +3603,6 @@
       }
     },
     "First nudge today at %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3750,7 +3631,6 @@
       }
     },
     "First nudge tomorrow at %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3779,7 +3659,6 @@
       }
     },
     "Food" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3836,7 +3715,6 @@
       }
     },
     "Gentle reminders" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3865,7 +3743,6 @@
       }
     },
     "Get Started" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3928,7 +3805,6 @@
       }
     },
     "Hydration reminders" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3963,7 +3839,6 @@
       }
     },
     "kcal" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3992,7 +3867,6 @@
       }
     },
     "Keep it on your Home Screen" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4021,7 +3895,6 @@
       }
     },
     "Let's start" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4050,7 +3923,6 @@
       }
     },
     "Log a drink in a tap, never miss a dose. Takes a minute to set up." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4135,7 +4007,6 @@
       }
     },
     "Long-press the Home Screen, tap Edit → Add Widget, then pick Nerpa → Today." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4164,7 +4035,6 @@
       }
     },
     "Manage" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4193,7 +4063,6 @@
       }
     },
     "Mark %@ taken" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4250,7 +4119,6 @@
       }
     },
     "Medications this week" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4279,7 +4147,6 @@
       }
     },
     "Midday break" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4308,7 +4175,6 @@
       }
     },
     "ml" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4337,7 +4203,6 @@
       }
     },
     "Most adults need 2–3 L a day. You can change it anytime." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4366,7 +4231,6 @@
       }
     },
     "Name" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4395,7 +4259,6 @@
       }
     },
     "Name (optional)" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4508,7 +4371,6 @@
       }
     },
     "Nerpa saves water and calories you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4537,7 +4399,6 @@
       }
     },
     "Nerpa saves water you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4566,7 +4427,6 @@
       }
     },
     "New Medication" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4595,7 +4455,6 @@
       }
     },
     "Next %@ %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4630,7 +4489,6 @@
       }
     },
     "Next month" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4659,7 +4517,6 @@
       }
     },
     "Next: %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4688,7 +4545,6 @@
       }
     },
     "Next: %@ %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4717,7 +4573,6 @@
       }
     },
     "Night quiet from" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4746,7 +4601,6 @@
       }
     },
     "Night quiet until" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4775,7 +4629,6 @@
       }
     },
     "No activity" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4860,7 +4713,6 @@
       }
     },
     "No drinks logged today" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4951,7 +4803,6 @@
       }
     },
     "No Medications" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4980,7 +4831,6 @@
       }
     },
     "Not now" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5009,7 +4859,6 @@
       }
     },
     "Notes" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5038,7 +4887,6 @@
       }
     },
     "Nothing logged" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5067,7 +4915,6 @@
       }
     },
     "Nothing logged yet" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5096,7 +4943,6 @@
       }
     },
     "Notifications are off, so reminders can't be delivered." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5125,7 +4971,6 @@
       }
     },
     "Notifications are off. Open Settings to enable them." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5182,7 +5027,6 @@
       }
     },
     "of %@ kcal · %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5267,7 +5111,6 @@
       }
     },
     "OK" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5296,7 +5139,6 @@
       }
     },
     "On Apple Watch, add the Nerpa Hydration and Medications complications to your watch face." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5353,7 +5195,6 @@
       }
     },
     "Once, %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5382,7 +5223,6 @@
       }
     },
     "One permission covers doses and water. Nights stay quiet." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5411,7 +5251,6 @@
       }
     },
     "One tap logging, on iPhone and Apple Watch" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5468,7 +5307,6 @@
       }
     },
     "Open Settings" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5497,7 +5335,6 @@
       }
     },
     "Opens the entry for editing" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5526,7 +5363,6 @@
       }
     },
     "Optional. Nerpa only reminds you about what you add yourself." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5555,7 +5391,6 @@
       }
     },
     "Optionally save the water you log to Health and see what other apps logged." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5584,7 +5419,6 @@
       }
     },
     "Palette" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5613,7 +5447,6 @@
       }
     },
     "Paused" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5642,7 +5475,6 @@
       }
     },
     "Previous month" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5671,7 +5503,6 @@
       }
     },
     "Quick add" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5728,7 +5559,6 @@
       }
     },
     "Quick Add holds up to %lld amounts." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5757,7 +5587,6 @@
       }
     },
     "Recent Activity" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5814,7 +5643,6 @@
       }
     },
     "Reminder %lld" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5877,7 +5705,6 @@
       }
     },
     "Reminders active" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5934,7 +5761,6 @@
       }
     },
     "Repeat" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5963,7 +5789,6 @@
       }
     },
     "Save" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -5992,7 +5817,6 @@
       }
     },
     "Save as quick preset" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6021,7 +5845,6 @@
       }
     },
     "Scheduled %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6050,7 +5873,6 @@
       }
     },
     "Scheduled %@ · logged %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6085,7 +5907,6 @@
       }
     },
     "Settings" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6114,7 +5935,6 @@
       }
     },
     "Seven day hydration chart" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6143,7 +5963,6 @@
       }
     },
     "Seven day medications chart" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6172,7 +5991,6 @@
       }
     },
     "Share Export" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6207,7 +6025,6 @@
       }
     },
     "Shows what was logged that day" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6236,7 +6053,6 @@
       }
     },
     "Skip" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6265,7 +6081,6 @@
       }
     },
     "Snooze" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6294,7 +6109,6 @@
       }
     },
     "Stays on your devices. No account." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6323,7 +6137,6 @@
       }
     },
     "Step %lld of %lld" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6358,7 +6171,6 @@
       }
     },
     "tablet" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6387,7 +6199,6 @@
       }
     },
     "Taken" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6416,7 +6227,6 @@
       }
     },
     "Taken · Snooze 10 min · Skip" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6473,7 +6283,6 @@
       }
     },
     "This amount is already in Quick Add." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6530,7 +6339,6 @@
       }
     },
     "Time" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6559,7 +6367,6 @@
       }
     },
     "Times" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6588,7 +6395,6 @@
       }
     },
     "Times per day" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6617,7 +6423,6 @@
       }
     },
     "Today" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6652,7 +6457,6 @@
       }
     },
     "Today's water intake." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6709,7 +6513,6 @@
       }
     },
     "Undo +%@ kcal" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6738,7 +6541,6 @@
       }
     },
     "Undo +%@ ml" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6767,7 +6569,6 @@
       }
     },
     "Unit" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6796,7 +6597,6 @@
       }
     },
     "Vitamin D" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6853,7 +6653,6 @@
       }
     },
     "Water and medications together." : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6882,7 +6681,6 @@
       }
     },
     "Water and medications, in one place" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6911,7 +6709,6 @@
       }
     },
     "Water reminders" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6940,7 +6737,6 @@
       }
     },
     "Water this week" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6969,7 +6765,6 @@
       }
     },
     "Your daily water goal" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -6998,7 +6793,6 @@
       }
     },
     "Your medications" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
