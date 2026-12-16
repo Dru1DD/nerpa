@@ -1,30 +1,14 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "%lld percent" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld%%"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld%%"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld%%"
-          }
-        }
-      }
-    },
     "+100 ml" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+100 ml"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -53,6 +37,12 @@
     },
     "+250 ml" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+250 ml"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -81,6 +71,12 @@
     },
     "+500 ml" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+500 ml"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -109,6 +105,12 @@
     },
     "💊 Time to take %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💊 Zeit für %@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -131,6 +133,12 @@
     },
     "💧 Time for a drink" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💧 Zeit zum Trinken"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -159,6 +167,12 @@
     },
     "A quick sip keeps you on track." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein kurzer Schluck hält dich auf Kurs."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -187,6 +201,12 @@
     },
     "Add Water" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wasser hinzufügen"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -209,6 +229,12 @@
     },
     "Amount (ml)" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menge (ml)"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -231,6 +257,12 @@
     },
     "Beer" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bier"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -253,6 +285,12 @@
     },
     "Coffee" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaffee"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -275,6 +313,12 @@
     },
     "Default" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -297,6 +341,12 @@
     },
     "Due now" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jetzt fällig"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -319,6 +369,12 @@
     },
     "Energy drink" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Energydrink"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -341,6 +397,12 @@
     },
     "High Contrast" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoher Kontrast"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -363,6 +425,12 @@
     },
     "Juice" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saft"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -385,6 +453,12 @@
     },
     "Log a glass of water in Nerpa." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Glas Wasser in Nerpa erfassen."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -407,6 +481,12 @@
     },
     "medication" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medikament"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -429,6 +509,12 @@
     },
     "Midnight" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mitternacht"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -451,6 +537,12 @@
     },
     "Milk" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Milch"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -473,6 +565,12 @@
     },
     "Missed" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verpasst"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -495,6 +593,12 @@
     },
     "Ocean" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ozean"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -517,6 +621,12 @@
     },
     "Other" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonstiges"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -539,6 +649,12 @@
     },
     "Skip" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überspringen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -561,6 +677,12 @@
     },
     "Skipped" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersprungen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -583,6 +705,12 @@
     },
     "Snooze 10 min" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In 10 Min. erinnern"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -605,6 +733,12 @@
     },
     "Soft drink" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Softdrink"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -627,6 +761,12 @@
     },
     "Spirits" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spirituosen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -649,6 +789,12 @@
     },
     "Taken" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genommen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -671,6 +817,12 @@
     },
     "Tea" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tee"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -693,6 +845,12 @@
     },
     "Today" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heute"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -715,6 +873,12 @@
     },
     "Upcoming" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anstehend"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -737,6 +901,12 @@
     },
     "Water" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wasser"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -757,58 +927,76 @@
         }
       }
     },
-    "Water %lld percent" : {
+    "Water %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wasser %@"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вода: %lld%%"
+            "value" : "Вода: %@"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вода: %lld%%"
+            "value" : "Вода: %@"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Woda: %lld%%"
+            "value" : "Woda: %@"
           }
         }
       }
     },
-    "Water %lld percent, medications %lld percent" : {
+    "Water %@, medications %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wasser %1$@, Medikamente %2$@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Water %1$lld percent, medications %2$lld percent"
+            "value" : "Water %1$@, medications %2$@"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вода: %lld%%, лекарства: %lld%%"
+            "value" : "Вода: %@, лекарства: %@"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вода: %lld%%, ліки: %lld%%"
+            "value" : "Вода: %@, ліки: %@"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Woda: %lld%%, leki: %lld%%"
+            "value" : "Woda: %@, leki: %@"
           }
         }
       }
     },
     "Wine" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wein"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",

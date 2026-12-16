@@ -1,0 +1,37 @@
+Nerpa erinnert dich an deine Tabletten und ans Trinken – und das Erfassen dauert nur Sekunden. Alles bleibt auf deinen Geräten. Kein Account, keine Anmeldung.
+
+MEDIKAMENTE
+• Tabletten, Vitamine und Nahrungsergänzung mit Name, Dosis und Notizen anlegen
+• Ein- oder mehrmals täglich, an ausgewählten Wochentagen oder einmalig
+• Direkt in der Mitteilung reagieren: Genommen, In 10 Min. erinnern oder Überspringen
+• Heutige Einnahmen auf einen Blick: anstehend, fällig, genommen, übersprungen
+
+TRINKEN
+• Getränke mit einem Tippen erfassen – mit bis zu vier Schnellmengen
+• Wasser, Kaffee, Tee, Saft, Milch und mehr. Alkohol zählt nicht zum Trinkziel
+• Tagesziel festlegen und zusehen, wie sich der Ring füllt
+• Optionale Trinkerinnerungen: Intervall wählen, Nachtruhe und Mittagspause festlegen, +100, +250 oder +500 ml direkt aus der Mitteilung erfassen. Ist dein Tagesziel erreicht, pausieren sie bis morgen
+
+APPLE WATCH
+• Tagesfortschritt, Schnelltasten und Einnahmen am Handgelenk
+• Mit der Digital Crown jede beliebige Menge erfassen
+• Einnahmen direkt auf der Watch als genommen oder übersprungen markieren
+
+WIDGETS & KOMPLIKATIONEN
+• Widgets für Home- und Sperrbildschirm für Wasser und Medikamente
+• Komplikationen für dein Zifferblatt
+
+VERLAUF
+• Wochendiagramme für Wasser und Medikamente
+• Monatskalender mit allem, was du an jedem Tag erfasst hast
+• Sieh, was du am häufigsten trinkst
+
+APPLE HEALTH (OPTIONAL)
+• Erfasstes Wasser in Apple Health sichern
+• Wasser aus anderen Apps getrennt sehen
+
+PRIVAT
+• Deine Daten bleiben auf iPhone und Apple Watch. Kein Account, kein Tracking
+• Daten jederzeit als JSON-Datei exportieren oder alles löschen
+
+Nerpa erinnert dich nur an das, was du selbst hinzufügst, und gibt keine medizinischen Ratschläge.

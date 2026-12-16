@@ -38,9 +38,9 @@ public struct DualProgressRings: View {
 
     private var valueText: String {
         if showMedications {
-            String(localized: "Water \(water.percent) percent, medications \(medications.percent) percent", bundle: .module)
+            String(localized: "Water \(water.percent.formatted(.percent)), medications \(medications.percent.formatted(.percent))", bundle: .module)
         } else {
-            String(localized: "Water \(water.percent) percent", bundle: .module)
+            String(localized: "Water \(water.percent.formatted(.percent))", bundle: .module)
         }
     }
 
@@ -88,7 +88,7 @@ public struct SingleProgressRing: View {
         }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(accessibilityName)
-        .accessibilityValue("\(progress.percent) percent")
+        .accessibilityValue(progress.percent.formatted(.percent))
     }
 }
 #endif

@@ -28,6 +28,12 @@
     "NSHealthShareUsageDescription" : {
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa liest Wasser und Kalorien, die andere Apps erfasst haben, und zeigt sie neben deinen eigenen Einträgen an."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -57,6 +63,12 @@
     "NSHealthUpdateUsageDescription" : {
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa sichert das Wasser und die Kalorien, die du erfasst, in Apple Health."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
