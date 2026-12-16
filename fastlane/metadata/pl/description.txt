@@ -1,0 +1,37 @@
+Nerpa przypomina o lekach i piciu wody, a zapis zajmuje kilka sekund. Wszystko zostaje na Twoich urządzeniach. Bez konta i rejestracji.
+
+LEKI
+• Dodawaj leki, witaminy i suplementy z nazwą, dawką i notatkami
+• Raz lub kilka razy dziennie, w wybrane dni tygodnia albo jednorazowo
+• Reaguj prosto z powiadomienia: Przyjęto, Odłóż o 10 min lub Pomiń
+• Dzisiejsze dawki w jednym miejscu: nadchodzące, do przyjęcia, przyjęte, pominięte
+
+WODA
+• Zapisuj napój jednym dotknięciem – masz do czterech szybkich ilości
+• Woda, kawa, herbata, sok, mleko i inne. Alkohol nie wlicza się do celu
+• Ustaw dzienny cel i patrz, jak wypełnia się pierścień
+• Opcjonalne przypomnienia o piciu: wybierz odstęp, ustaw ciszę nocną i przerwę w ciągu dnia, dodawaj +100, +250 lub +500 ml prosto z powiadomienia. Po osiągnięciu dziennego celu milkną do jutra
+
+APPLE WATCH
+• Postęp dnia, szybkie przyciski i dzisiejsze dawki na nadgarstku
+• Dowolna ilość za pomocą Digital Crown
+• Oznaczaj dawki jako przyjęte lub pominięte prosto na zegarku
+
+WIDŻETY I KOMPLIKACJE
+• Widżety na ekran początkowy i ekran blokady: woda i leki
+• Komplikacje na tarczę zegarka
+
+HISTORIA
+• Tygodniowe wykresy wody i leków
+• Kalendarz miesiąca ze wszystkimi wpisami z każdego dnia
+• Zobacz, co pijesz najczęściej
+
+APPLE ZDROWIE (OPCJONALNIE)
+• Zapisuj wypitą wodę w aplikacji Zdrowie
+• Woda z innych aplikacji widoczna osobno
+
+PRYWATNOŚĆ
+• Dane zostają na iPhonie i Apple Watch. Bez konta, bez śledzenia
+• Eksport danych do pliku JSON lub usunięcie wszystkiego w dowolnej chwili
+
+Nerpa przypomina tylko o tym, co dodasz. Aplikacja nie udziela porad medycznych.

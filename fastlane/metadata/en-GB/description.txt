@@ -1,0 +1,37 @@
+Nerpa reminds you to take your medicines and drink enough water, and logging takes seconds. Everything stays on your devices. No account, no sign-up.
+
+MEDICATION REMINDERS
+• Add tablets, vitamins and supplements with name, dose and notes
+• Schedule them once or several times a day, on chosen days of the week, or just once
+• Respond straight from the notification: Taken, Snooze 10 min or Skip
+• See today's doses at a glance: upcoming, due, taken or skipped
+
+WATER TRACKING
+• Log a drink in one tap with up to four Quick Add amounts
+• Track water, coffee, tea, juice, milk and more. Alcohol doesn't count towards your goal
+• Set a daily goal and watch the ring fill up
+• Optional hydration reminders: choose the interval, set night-time quiet hours and a midday break, and log +100, +250 or +500 ml straight from the notification. Once you reach today's goal, they pause until tomorrow
+
+APPLE WATCH
+• Today's progress, quick-add buttons and doses on your wrist
+• Turn the Digital Crown to log any amount
+• Mark doses as taken or skipped from your Watch
+
+WIDGETS & COMPLICATIONS
+• Home Screen and Lock Screen widgets for water and medication
+• Complications for your watch face
+
+HISTORY
+• Weekly charts for water and medication
+• A month calendar with everything you logged each day
+• See which drinks you have most often
+
+APPLE HEALTH (OPTIONAL)
+• Save the water you log to Apple Health
+• See water logged by other apps, shown separately
+
+PRIVATE BY DESIGN
+• Your data stays on your iPhone and Apple Watch. No account, no tracking
+• Export your data as a JSON file or delete everything whenever you like
+
+Nerpa only reminds you about what you add yourself. It does not give medical advice.

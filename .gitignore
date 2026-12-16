@@ -8,3 +8,10 @@ DerivedData/
 obsidian/
 docs/research
 docs/gemini_research
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/test_output
+*.p8
+*api_key*.json
