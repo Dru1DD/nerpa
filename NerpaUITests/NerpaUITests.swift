@@ -35,7 +35,7 @@ final class NerpaUITests: XCTestCase {
         XCTAssertTrue(value(of: "hydration-total").contains("0.00 / 2.50 L"))
         app.buttons["add-water-250"].tap()
         waitForValue("hydration-total", containing: "0.25 / 2.50 L")
-        waitForValue("hydration-total", containing: "10 percent")
+        waitForValue("hydration-total", containing: "10%")
         XCTAssertTrue(app.staticTexts["Water"].exists)
     }
 

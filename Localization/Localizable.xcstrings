@@ -4,6 +4,12 @@
     "—" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "—"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -32,6 +38,12 @@
     },
     "%@ · %@ kcal" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$@ kcal"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -60,6 +72,12 @@
     },
     "%@ · %@ ml" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$@ ml"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93,6 +111,12 @@
     "%@ / %@ kcal" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ / %2$@ kcal"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -115,6 +139,12 @@
     },
     "%@ / %@ L" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ / %2$@ l"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -138,6 +168,12 @@
     "%@ %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ %2$@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -166,6 +202,12 @@
     },
     "%@ kcal" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ kcal"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -189,6 +231,12 @@
     "%@ kcal more in Apple Health from other apps" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weitere %@ kcal aus anderen Apps in Apple Health"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -211,6 +259,12 @@
     },
     "%@ L" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ l"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -234,6 +288,12 @@
     "%@ L / day" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ l / Tag"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -257,6 +317,12 @@
     "%@ liters" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Liter"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -279,6 +345,12 @@
     },
     "%@ ml" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ml"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -302,6 +374,12 @@
     "%@ ml more in Apple Health from other apps" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weitere %@ ml aus anderen Apps in Apple Health"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -322,31 +400,43 @@
         }
       }
     },
-    "%@ of %@ liters, %lld percent" : {
+    "%@ of %@ liters, %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ von %2$@ Litern, %3$@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ z %2$@ l, %3$lld%%"
+            "value" : "%1$@ z %2$@ l, %3$@"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ из %2$@ л, %3$lld%%"
+            "value" : "%1$@ из %2$@ л, %3$@"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ з %2$@ л, %3$lld%%"
+            "value" : "%1$@ з %2$@ л, %3$@"
           }
         }
       }
     },
     "%@ taken" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ genommen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -367,41 +457,31 @@
         }
       }
     },
-    "%@ upcoming reminders scheduled" : {
-
-    },
-    "%@, %lld percent of goal" : {
+    "%@, %@ of goal" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@ des Ziels"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@, %2$lld%% celu"
+            "value" : "%1$@, %2$@ celu"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@, %2$lld%% от цели"
+            "value" : "%1$@, %2$@ от цели"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@, %2$lld%% від мети"
-          }
-        }
-      }
-    },
-    "%@%%" : {
-
-    },
-    "%@%% · %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@%% · %2$@"
+            "value" : "%1$@, %2$@ від мети"
           }
         }
       }
@@ -412,6 +492,12 @@
     "%lld" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -435,6 +521,12 @@
     "%lld · %@ ml" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld · %2$@ ml"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -464,6 +556,12 @@
     "%lld / %lld" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld / %2$lld"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -493,6 +591,12 @@
     "%lld / %lld taken" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld / %2$lld genommen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -516,6 +620,12 @@
     "%lld drinks · %@ ml left" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getränke: %1$lld · noch %2$@ ml"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -545,6 +655,12 @@
     "%lld h" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Std."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -568,6 +684,12 @@
     "%lld min" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Min."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -591,6 +713,12 @@
     "%lld of %lld doses" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld von %2$lld Einnahmen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -620,6 +748,12 @@
     "%lld of %lld taken" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld von %2$lld genommen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -643,6 +777,12 @@
     "%lld of %lld taken, next %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld von %2$lld genommen, nächste: %3$@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -664,8 +804,25 @@
       }
     },
     "%lld upcoming reminders scheduled" : {
-      "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Erinnerung geplant"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Erinnerungen geplant"
+                }
+              }
+            }
+          }
+        },
         "en" : {
           "variations" : {
             "plural" : {
@@ -779,6 +936,12 @@
     "%lld/%lld" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld/%2$lld"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -805,55 +968,15 @@
         }
       }
     },
-    "%lld%%" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld%%"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld%%"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld%%"
-          }
-        }
-      }
-    },
-    "%lld%% · %@" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld%% · %2$@"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld%% · %2$@"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld%% · %2$@"
-          }
-        }
-      }
-    },
     "%lld×" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld×"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -880,6 +1003,12 @@
     "+%@ kcal" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%@ kcal"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -903,6 +1032,12 @@
     "+%@ ml" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%@ ml"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -926,6 +1061,12 @@
     "+%@ ml · %@ kcal" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%1$@ ml · %2$@ kcal"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -949,6 +1090,12 @@
     "+%lld" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%lld"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -972,6 +1119,12 @@
     "+%lld ml" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%lld ml"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -992,12 +1145,15 @@
         }
       }
     },
-    "≈ %@ glasses" : {
-
-    },
     "≈ %@ kcal" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≈ %@ kcal"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1019,8 +1175,13 @@
       }
     },
     "≈ %lld glasses" : {
-      "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≈ %lld Gläser à 250 ml"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1044,6 +1205,12 @@
     "💊 %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💊 %@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1067,6 +1234,12 @@
     "💧 Time for a drink" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💧 Zeit zum Trinken"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1090,6 +1263,12 @@
     "A quick sip keeps you on track." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein kurzer Schluck hält dich auf Kurs."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1113,6 +1292,12 @@
     "Add" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1136,6 +1321,12 @@
     "Add %@, %@ kilocalories" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ hinzufügen, %2$@ Kilokalorien"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1159,6 +1350,12 @@
     "Add %@, %@ milliliters" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ hinzufügen, %2$@ Milliliter"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1182,6 +1379,12 @@
     "Add %lld kilocalories" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Kilokalorien hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1205,6 +1408,12 @@
     "Add %lld milliliters" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Milliliter hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1228,6 +1437,12 @@
     "Add %lld milliliters of water" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Milliliter Wasser hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1251,6 +1466,12 @@
     "Add a medication reminder" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medikamenten-Erinnerung hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1273,6 +1494,12 @@
     },
     "Add a medication to get reminders." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Füge ein Medikament hinzu, um Erinnerungen zu bekommen."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1296,6 +1523,12 @@
     "Add Amount" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menge hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1319,6 +1552,12 @@
     "Add another" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weitere hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1342,6 +1581,12 @@
     "Add Drink" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getränk hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1365,6 +1610,12 @@
     "Add Food" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Essen hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1388,6 +1639,12 @@
     "Add medication" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medikament hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1411,6 +1668,12 @@
     "Add Medication" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medikament hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1434,6 +1697,12 @@
     "Add Time" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uhrzeit hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1457,6 +1726,12 @@
     "Add your first medication" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Füge dein erstes Medikament hinzu"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1480,6 +1755,12 @@
     "Added %@ kcal" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ kcal hinzugefügt"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1503,6 +1784,12 @@
     "Added %@ ml · %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ ml hinzugefügt · %2$@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1525,6 +1812,12 @@
     },
     "Alcohol doesn't count toward your water goal." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alkohol zählt nicht zu deinem Trinkziel."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1548,6 +1841,12 @@
     "All done for today" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für heute alles erledigt"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1571,6 +1870,12 @@
     "Also remove from Apple Health" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auch aus Apple Health entfernen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1600,6 +1905,12 @@
     "Amount" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menge"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1623,6 +1934,12 @@
     "Amount (ml)" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menge (ml)"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1645,6 +1962,12 @@
     },
     "Appearance" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Darstellung"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1667,6 +1990,12 @@
     },
     "Apple Health" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Health"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1689,6 +2018,12 @@
     },
     "Apple Health isn't available on this device." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Health ist auf diesem Gerät nicht verfügbar."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1712,6 +2047,12 @@
     "Average" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durchschnitt"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1735,6 +2076,12 @@
     "Back" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1758,6 +2105,12 @@
     "Beverages" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getränke"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1787,6 +2140,12 @@
     "Break from" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause von"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1810,6 +2169,12 @@
     "Break until" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause bis"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1832,6 +2197,12 @@
     },
     "Buttons for logging water on Today and Apple Watch. Swipe to remove, hold and drag to reorder." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tasten zum Erfassen von Wasser unter „Heute“ und auf der Apple Watch. Zum Entfernen wischen, zum Sortieren halten und ziehen."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1855,6 +2226,12 @@
     "Calendar" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalender"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1878,6 +2255,12 @@
     "Calorie Presets" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalorienvorlagen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1901,6 +2284,12 @@
     "Calories" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalorien"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1924,6 +2313,12 @@
     "Calories (kcal)" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalorien (kcal)"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1947,6 +2342,12 @@
     "Can't Save Amount" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menge kann nicht gesichert werden"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1970,6 +2371,12 @@
     "Cancel" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1999,6 +2406,12 @@
     "Choose drink" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getränk wählen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2021,6 +2434,12 @@
     },
     "Colors for the app, widgets and Apple Watch." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Farben für App, Widgets und Apple Watch."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2043,6 +2462,12 @@
     },
     "Connect Apple Health" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit Apple Health verbinden"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2066,6 +2491,12 @@
     "Connected" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbunden"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2089,6 +2520,12 @@
     "Connected to Apple Health" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit Apple Health verbunden"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2112,6 +2549,12 @@
     "Continue" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiter"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2141,6 +2584,12 @@
     "Custom amount" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigene Menge"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2164,6 +2613,12 @@
     "Daily Goals" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tagesziele"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2187,6 +2642,12 @@
     "Daily water goal" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tägliches Trinkziel"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2210,6 +2671,12 @@
     "Dashboard" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersicht"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2238,6 +2705,12 @@
     },
     "Data" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daten"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2267,6 +2740,12 @@
     "Date" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datum"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2290,6 +2769,12 @@
     "Day" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tag"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2313,6 +2798,12 @@
     "Days" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tage"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2336,6 +2827,12 @@
     "Delete" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Löschen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2365,6 +2862,12 @@
     "Delete All Data" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Daten löschen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2394,6 +2897,12 @@
     "Deleted %@ kcal" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ kcal gelöscht"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2417,6 +2926,12 @@
     "Deleted %@ ml · %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ ml gelöscht · %2$@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -2446,6 +2961,12 @@
     "Dose" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dosis"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2469,6 +2990,12 @@
     "Dose amount" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menge"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2492,6 +3019,12 @@
     "Dose reminders with Taken, Snooze and Skip" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erinnerungen mit „Genommen“, „Später“ und „Überspringen“"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2515,6 +3048,12 @@
     "Dose taken" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einnahme erfasst"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2538,6 +3077,12 @@
     "Dose unit" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einheit"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2561,6 +3106,12 @@
     "Doses taken today and the next reminder." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heutige Einnahmen und die nächste Erinnerung."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2584,6 +3135,12 @@
     "Drink" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getränk"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2607,6 +3164,12 @@
     "Drink logged" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getränk erfasst"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2630,6 +3193,12 @@
     "Drinks" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getränke"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2653,6 +3222,12 @@
     "Edit Amount" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menge bearbeiten"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2676,6 +3251,12 @@
     "Edit Drink" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getränk bearbeiten"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2699,6 +3280,12 @@
     "Edit Food" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Essen bearbeiten"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2722,6 +3309,12 @@
     "Edit Medication" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medikament bearbeiten"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2745,6 +3338,12 @@
     "Edit quick-add amount, %lld milliliters" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnellmenge bearbeiten, %lld Milliliter"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2768,6 +3367,12 @@
     "Enter an amount from %lld to %lld ml." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib eine Menge von %lld bis %lld ml ein."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2791,6 +3396,12 @@
     "Every" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2820,6 +3431,24 @@
     "Every %lld h" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Stündlich"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Alle %lld Std."
+                }
+              }
+            }
+          }
+        },
         "pl" : {
           "variations" : {
             "plural" : {
@@ -2915,6 +3544,12 @@
     "Every day" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeden Tag"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2938,6 +3573,12 @@
     "Example notification: %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beispielmitteilung: %@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2961,6 +3602,12 @@
     "Example Today widget" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beispiel: Widget „Heute“"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2983,6 +3630,12 @@
     },
     "Export creates a JSON file on this device. Delete All removes Nerpa data on iPhone and syncs deletions to Apple Watch." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Export erstellt eine JSON-Datei auf diesem Gerät. „Alle Daten löschen“ entfernt die Nerpa-Daten auf dem iPhone und überträgt das Löschen auf die Apple Watch."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3006,6 +3659,12 @@
     "Export Data" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daten exportieren"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3035,6 +3694,12 @@
     "Fine-tune" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Feinjustieren"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3058,6 +3723,12 @@
     "First nudge today at %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erste Erinnerung heute um %@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3081,6 +3752,12 @@
     "First nudge tomorrow at %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erste Erinnerung morgen um %@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3104,6 +3781,12 @@
     "Food" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Essen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3124,19 +3807,14 @@
         }
       }
     },
-    "From %@ to %@ ml." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "From %1$@ to %2$@ ml."
-          }
-        }
-      }
-    },
     "From %lld to %lld ml." : {
-      "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Von %lld bis %lld ml."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3160,6 +3838,12 @@
     "Gentle reminders" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sanfte Erinnerungen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3183,6 +3867,12 @@
     "Get Started" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los geht’s"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3211,6 +3901,12 @@
     },
     "Hydration" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trinken"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3234,6 +3930,12 @@
     "Hydration reminders" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trinkerinnerungen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3263,6 +3965,12 @@
     "kcal" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kcal"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3286,6 +3994,12 @@
     "Keep it on your Home Screen" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Griffbereit auf dem Home-Bildschirm"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3309,6 +4023,12 @@
     "Let's start" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legen wir los"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3332,6 +4052,12 @@
     "Log a drink in a tap, never miss a dose. Takes a minute to set up." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getränke mit einem Tippen erfassen, keine Einnahme verpassen. In einer Minute eingerichtet."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3354,6 +4080,12 @@
     },
     "Log a drink or mark a dose to see today here." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erfasse ein Getränk oder eine Einnahme, um deinen Tag hier zu sehen."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3376,6 +4108,12 @@
     },
     "Log drinks to see which beverages you have most often." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erfasse Getränke, um zu sehen, was du am häufigsten trinkst."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3399,6 +4137,12 @@
     "Long-press the Home Screen, tap Edit → Add Widget, then pick Nerpa → Today." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Halte den Home-Bildschirm gedrückt, tippe auf „Bearbeiten“ → „Widget hinzufügen“ und wähle Nerpa → „Heute“."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3422,6 +4166,12 @@
     "Manage" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwalten"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3445,6 +4195,12 @@
     "Mark %@ taken" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ als genommen markieren"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3467,6 +4223,12 @@
     },
     "Medications" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medikamente"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3490,6 +4252,12 @@
     "Medications this week" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medikamente diese Woche"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3513,6 +4281,12 @@
     "Midday break" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mittagspause"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3536,6 +4310,12 @@
     "ml" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ml"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3559,6 +4339,12 @@
     "Most adults need 2–3 L a day. You can change it anytime." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die meisten Erwachsenen brauchen 2–3 l am Tag. Du kannst das jederzeit ändern."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3582,6 +4368,12 @@
     "Name" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3605,6 +4397,12 @@
     "Name (optional)" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name (optional)"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3627,6 +4425,12 @@
     },
     "Nerpa" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3649,6 +4453,12 @@
     },
     "Nerpa only reminds you about medications you add yourself. It does not give medical advice." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa erinnert dich nur an Medikamente, die du selbst hinzufügst. Die App gibt keine medizinischen Ratschläge."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3671,6 +4481,12 @@
     },
     "Nerpa reminds you about medications and hydration you configure. It does not provide medical advice." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa erinnert dich an Medikamente und ans Trinken, so wie du es einstellst. Die App gibt keine medizinischen Ratschläge."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3694,6 +4510,12 @@
     "Nerpa saves water and calories you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa sichert erfasstes Wasser und Kalorien in Health und zeigt Mengen aus anderen Apps separat an. Den Zugriff kannst du jederzeit in der Health-App ändern."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3717,6 +4539,12 @@
     "Nerpa saves water you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa sichert erfasstes Wasser in Health und zeigt Mengen aus anderen Apps separat an. Den Zugriff kannst du jederzeit in der Health-App ändern."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3740,6 +4568,12 @@
     "New Medication" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Medikament"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3763,6 +4597,12 @@
     "Next %@ %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nächste: %1$@ %2$@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -3792,6 +4632,12 @@
     "Next month" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nächster Monat"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3815,6 +4661,12 @@
     "Next: %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nächste: %@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3838,6 +4690,12 @@
     "Next: %@ %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nächste: %1$@ %2$@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3861,6 +4719,12 @@
     "Night quiet from" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nachtruhe von"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3884,6 +4748,12 @@
     "Night quiet until" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nachtruhe bis"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3907,6 +4777,12 @@
     "No activity" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Aktivität"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3929,6 +4805,12 @@
     },
     "No doses scheduled this week." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Woche sind keine Einnahmen geplant."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3951,6 +4833,12 @@
     },
     "No doses today" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heute keine Einnahmen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3974,6 +4862,12 @@
     "No drinks logged today" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heute noch keine Getränke erfasst."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4002,6 +4896,12 @@
     },
     "No drinks or doses on this day." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An diesem Tag keine Getränke oder Einnahmen."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4024,6 +4924,12 @@
     },
     "No drinks this week yet." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Woche noch keine Getränke."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4047,6 +4953,12 @@
     "No Medications" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Medikamente"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4070,6 +4982,12 @@
     "Not now" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht jetzt"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4093,6 +5011,12 @@
     "Notes" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notizen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4116,6 +5040,12 @@
     "Nothing logged" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nichts erfasst"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4139,6 +5069,12 @@
     "Nothing logged yet" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch nichts erfasst"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4162,6 +5098,12 @@
     "Notifications are off, so reminders can't be delivered." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mitteilungen sind aus, daher kommen keine Erinnerungen an."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4185,6 +5127,12 @@
     "Notifications are off. Open Settings to enable them." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mitteilungen sind aus. Aktiviere sie in den Einstellungen."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4207,6 +5155,12 @@
     },
     "now" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "jetzt"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4227,31 +5181,43 @@
         }
       }
     },
-    "of %@ kcal · %lld%%" : {
+    "of %@ kcal · %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "von %1$@ kcal · %2$@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "z %1$@ kcal · %2$lld%%"
+            "value" : "z %1$@ kcal · %2$@"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "из %1$@ ккал · %2$lld%%"
+            "value" : "из %1$@ ккал · %2$@"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "з %1$@ ккал · %2$lld%%"
+            "value" : "з %1$@ ккал · %2$@"
           }
         }
       }
     },
     "of %@ L" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "von %@ l"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4272,58 +5238,30 @@
         }
       }
     },
-    "of %@ L · %@%%" : {
+    "of %@ L · %@" : {
       "localizations" : {
-        "en" : {
+        "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "of %1$@ L · %2$@%%"
+            "state" : "translated",
+            "value" : "von %1$@ l · %2$@"
           }
-        }
-      }
-    },
-    "of %@ L · %lld%%" : {
-      "extractionState" : "stale",
-      "localizations" : {
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "z %1$@ l · %2$lld%%"
+            "value" : "z %1$@ l · %2$@"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "из %1$@ л · %2$lld%%"
+            "value" : "из %1$@ л · %2$@"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "з %1$@ л · %2$lld%%"
-          }
-        }
-      }
-    },
-    "of %@ L · 64%%" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "z %@ l · 64%%"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "из %@ л · 64%%"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "з %@ л · 64%%"
+            "value" : "з %1$@ л · %2$@"
           }
         }
       }
@@ -4331,6 +5269,12 @@
     "OK" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4354,6 +5298,12 @@
     "On Apple Watch, add the Nerpa Hydration and Medications complications to your watch face." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Füge auf der Apple Watch die Nerpa-Komplikationen „Trinken“ und „Medikamente“ zu deinem Zifferblatt hinzu."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4376,6 +5326,12 @@
     },
     "Once" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einmalig"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4399,6 +5355,12 @@
     "Once, %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einmalig, %@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4422,6 +5384,12 @@
     "One permission covers doses and water. Nights stay quiet." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine Erlaubnis für Einnahmen und Wasser. Nachts bleibt es ruhig."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4445,6 +5413,12 @@
     "One tap logging, on iPhone and Apple Watch" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erfassen mit einem Tippen, auf iPhone und Apple Watch"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4467,6 +5441,12 @@
     },
     "Only samples Nerpa created are removed. Data from other apps is left alone." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur von Nerpa erstellte Einträge werden entfernt. Daten anderer Apps bleiben unberührt."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4490,6 +5470,12 @@
     "Open Settings" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen öffnen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4513,6 +5499,12 @@
     "Opens the entry for editing" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnet den Eintrag zum Bearbeiten"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4536,6 +5528,12 @@
     "Optional. Nerpa only reminds you about what you add yourself." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optional. Nerpa erinnert dich nur an das, was du selbst hinzufügst."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4559,6 +5557,12 @@
     "Optionally save the water you log to Health and see what other apps logged." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sichere erfasstes Wasser optional in Health und sieh, was andere Apps erfasst haben."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4582,6 +5586,12 @@
     "Palette" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Farbpalette"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4605,6 +5615,12 @@
     "Paused" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pausiert"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4628,6 +5644,12 @@
     "Previous month" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorheriger Monat"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4651,6 +5673,12 @@
     "Quick add" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnell hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4673,6 +5701,12 @@
     },
     "Quick Add" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnell hinzufügen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4696,6 +5730,12 @@
     "Quick Add holds up to %lld amounts." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„Schnell hinzufügen“ fasst bis zu %lld Mengen."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4719,6 +5759,12 @@
     "Recent Activity" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letzte Aktivität"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4741,6 +5787,12 @@
     },
     "Regularly" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regelmäßig"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4764,6 +5816,12 @@
     "Reminder %lld" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erinnerung %lld"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4786,6 +5844,12 @@
     },
     "Reminders" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erinnerungen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4815,6 +5879,12 @@
     "Reminders active" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erinnerungen aktiv"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4837,6 +5907,12 @@
     },
     "Reminders pause once today's water goal is met and start again tomorrow. They never fire during night quiet hours or the midday break." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Erinnerungen pausieren, sobald dein heutiges Trinkziel erreicht ist, und starten morgen neu. Während der Nachtruhe und der Mittagspause kommen keine."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4860,6 +5936,12 @@
     "Repeat" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiederholen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4883,6 +5965,12 @@
     "Save" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sichern"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4906,6 +5994,12 @@
     "Save as quick preset" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als Vorlage sichern"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4929,6 +6023,12 @@
     "Scheduled %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geplant: %@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4952,6 +6052,12 @@
     "Scheduled %@ · logged %@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geplant %1$@ · erfasst %2$@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -4981,6 +6087,12 @@
     "Settings" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5004,6 +6116,12 @@
     "Seven day hydration chart" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trinkdiagramm der letzten sieben Tage"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5027,6 +6145,12 @@
     "Seven day medications chart" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medikamentendiagramm der letzten sieben Tage"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5050,6 +6174,12 @@
     "Share Export" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export teilen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5079,6 +6209,12 @@
     "Shows what was logged that day" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigt, was an diesem Tag erfasst wurde"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5102,6 +6238,12 @@
     "Skip" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überspringen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5125,6 +6267,12 @@
     "Snooze" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Später erinnern"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5148,6 +6296,12 @@
     "Stays on your devices. No account." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bleibt auf deinen Geräten. Kein Account."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5171,6 +6325,12 @@
     "Step %lld of %lld" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schritt %1$lld von %2$lld"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -5200,6 +6360,12 @@
     "tablet" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tablette"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5223,6 +6389,12 @@
     "Taken" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genommen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5246,6 +6418,12 @@
     "Taken · Snooze 10 min · Skip" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genommen · In 10 Min. erinnern · Überspringen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5268,6 +6446,12 @@
     },
     "Tap a quick-add amount above to log your first drink." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippe oben auf eine Schnellmenge, um dein erstes Getränk zu erfassen."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5291,6 +6475,12 @@
     "This amount is already in Quick Add." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Menge ist schon in „Schnell hinzufügen“."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5313,6 +6503,12 @@
     },
     "This permanently removes drinks, food, medications, presets and reminder settings on this device. Your Apple Watch will receive the deletions." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dadurch werden Getränke, Essen, Medikamente, Vorlagen und Erinnerungseinstellungen auf diesem Gerät endgültig gelöscht. Deine Apple Watch übernimmt das Löschen."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5336,6 +6532,12 @@
     "Time" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uhrzeit"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5359,6 +6561,12 @@
     "Times" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uhrzeiten"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5382,6 +6590,12 @@
     "Times per day" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mal pro Tag"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5405,6 +6619,12 @@
     "Today" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heute"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5434,6 +6654,12 @@
     "Today's water intake." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine heutige Trinkmenge."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5456,6 +6682,12 @@
     },
     "Undo" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Widerrufen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5479,6 +6711,12 @@
     "Undo +%@ kcal" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%@ kcal widerrufen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5502,6 +6740,12 @@
     "Undo +%@ ml" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%@ ml widerrufen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5525,6 +6769,12 @@
     "Unit" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einheit"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5548,6 +6798,12 @@
     "Vitamin D" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vitamin D"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5570,6 +6826,12 @@
     },
     "Water" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wasser"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5593,6 +6855,12 @@
     "Water and medications together." : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wasser und Medikamente zusammen."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5616,6 +6884,12 @@
     "Water and medications, in one place" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wasser und Medikamente an einem Ort"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5639,6 +6913,12 @@
     "Water reminders" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trinkerinnerungen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5662,6 +6942,12 @@
     "Water this week" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wasser diese Woche"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5685,6 +6971,12 @@
     "Your daily water goal" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein tägliches Trinkziel"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5708,6 +7000,12 @@
     "Your medications" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Medikamente"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",

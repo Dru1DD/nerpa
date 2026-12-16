@@ -128,7 +128,7 @@ struct TodayView: View {
                 .contentTransition(.numericText(value: water.value))
                 .minimumScaleFactor(0.6)
                 .lineLimit(1)
-            Text("of \(Format.liters(water.goal)) L · \(water.percent)%")
+            Text("of \(Format.liters(water.goal)) L · \(water.percent.formatted(.percent))")
                 .font(.caption)
                 .foregroundStyle(.secondary)
                 .lineLimit(1)
@@ -136,7 +136,7 @@ struct TodayView: View {
         }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("Hydration")
-        .accessibilityValue("\(Format.liters(water.value)) of \(Format.liters(water.goal)) liters, \(water.percent) percent")
+        .accessibilityValue("\(Format.liters(water.value)) of \(Format.liters(water.goal)) liters, \(water.percent.formatted(.percent))")
     }
 
     private var medsStat: some View {
@@ -289,7 +289,7 @@ struct HydrationView: View {
         content
             .accessibilityElement(children: .contain)
             .accessibilityLabel("Hydration")
-            .accessibilityValue("\(liters) of \(Format.liters(progress.goal)) liters, \(progress.percent) percent")
+            .accessibilityValue("\(liters) of \(Format.liters(progress.goal)) liters, \(progress.percent.formatted(.percent))")
     }
 
     @ViewBuilder
@@ -299,7 +299,7 @@ struct HydrationView: View {
             SingleProgressRing(progress: progress, gradient: entry.appearance.waterGradient,
                                centerText: "\(progress.percent)", accessibilityName: "Hydration")
         case .accessoryInline:
-            Text("\(progress.percent)% · \(liters)")
+            Text(verbatim: "\(progress.percent.formatted(.percent)) · \(liters)")
         #if os(watchOS)
         case .accessoryCorner:
             Image(systemName: "drop.fill")
@@ -313,7 +313,7 @@ struct HydrationView: View {
                     } minimumValueLabel: {
                         Text(verbatim: "")
                     } maximumValueLabel: {
-                        Text(verbatim: "\(progress.percent)%")
+                        Text(progress.percent.formatted(.percent))
                     }
                     .tint(entry.appearance.waterEnd)
                 }
@@ -327,7 +327,7 @@ struct HydrationView: View {
             }
         default:
             VStack(spacing: 4) {
-                BadgeRing(progress: progress, symbol: "drop.fill", value: "\(progress.percent)%",
+                BadgeRing(progress: progress, symbol: "drop.fill", value: progress.percent.formatted(.percent),
                           animatedValue: Double(progress.percent), accessibilityName: "Hydration")
                 Text(liters)
                     .font(.headline.monospacedDigit())
@@ -401,7 +401,7 @@ struct MedicationStatusView: View {
                     } minimumValueLabel: {
                         Text(verbatim: "")
                     } maximumValueLabel: {
-                        Text(verbatim: "\(summary.medicationProgress.percent)%")
+                        Text(summary.medicationProgress.percent.formatted(.percent))
                     }
                     .tint(entry.appearance.medsEnd)
                 }

@@ -65,7 +65,7 @@ struct ActivityDashboardView: View {
                 Text(title).font(.headline).foregroundStyle(tint)
                 Spacer()
                 if let percent {
-                    Text("\(percent)%").font(.subheadline.monospacedDigit()).foregroundStyle(.secondary)
+                    Text(percent.formatted(.percent)).font(.subheadline.monospacedDigit()).foregroundStyle(.secondary)
                 }
             }
             Text(value).font(.title3.weight(.semibold).monospacedDigit())

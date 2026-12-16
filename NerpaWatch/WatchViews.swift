@@ -61,7 +61,7 @@ private struct WaterPage: View {
                 .frame(maxWidth: 130, maxHeight: 130)
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel("Water")
-                .accessibilityValue(String(localized: "\(Format.liters(progress.value)) of \(Format.liters(progress.goal)) liters, \(progress.percent) percent"))
+                .accessibilityValue(String(localized: "\(Format.liters(progress.value)) of \(Format.liters(progress.goal)) liters, \(progress.percent.formatted(.percent))"))
 
                 VStack {
                     HStack {
@@ -155,7 +155,7 @@ private struct CaloriesPage: View {
         MetricPage(tint: .orange) {
             BigRing(progress: progress, tint: .orange, symbol: "fork.knife",
                     value: Format.kcal(progress.value), unit: String(localized: "kcal"),
-                    caption: String(localized: "of \(Format.kcal(progress.goal)) kcal · \(progress.percent)%"),
+                    caption: String(localized: "of \(Format.kcal(progress.goal)) kcal · \(progress.percent.formatted(.percent))"),
                     a11yName: "Calories")
         } actions: {
             UndoRow(matches: { if case .food = $0 { true } else { false } })

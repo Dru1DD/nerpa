@@ -517,7 +517,7 @@ private struct WidgetMock: View {
         HStack(alignment: .top, spacing: 16) {
             column(title: "Water", symbol: "drop.fill", tint: preset.waterEnd,
                    value: String(localized: "\(Format.liters(goal * 0.64)) L"),
-                   caption: String(localized: "of \(Format.liters(goal)) L · 64%"), fraction: 0.64)
+                   caption: String(localized: "of \(Format.liters(goal)) L · \(64.formatted(.percent))"), fraction: 0.64)
             column(title: "Medications", symbol: "pills.fill", tint: preset.medsEnd,
                    value: "1/2",
                    caption: String(localized: "Next \(Format.time(evening)) \(medication?.name ?? String(localized: "Vitamin D"))"),

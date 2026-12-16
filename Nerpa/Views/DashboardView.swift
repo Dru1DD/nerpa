@@ -246,7 +246,7 @@ struct ProgressRow: View {
                     .font(.headline)
                     .foregroundStyle(tint)
                 Spacer()
-                Text("\(progress.percent)%")
+                Text(progress.percent.formatted(.percent))
                     .font(.subheadline.monospacedDigit())
                     .foregroundStyle(.secondary)
             }
@@ -258,7 +258,7 @@ struct ProgressRow: View {
         .padding(.vertical, 4)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text(title))
-        .accessibilityValue("\(value), \(progress.percent) percent of goal")
+        .accessibilityValue("\(value), \(progress.percent.formatted(.percent)) of goal")
         .accessibilityIdentifier(identifier)
     }
 }
