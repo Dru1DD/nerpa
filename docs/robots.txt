@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dru1dd.github.io/nerpa/sitemap.xml

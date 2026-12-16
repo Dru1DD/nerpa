@@ -1,0 +1,42 @@
+# Nerpa: Pill & Water Reminder
+
+> Water tracker and medication reminders for iPhone and Apple Watch. Currently in TestFlight beta.
+
+Nerpa is a lightweight daily health tracker for iPhone and Apple Watch. It brings water tracking and medication reminders together so logging a drink or marking a dose takes a couple of seconds.
+
+## Try it
+
+- [TestFlight beta](https://testflight.apple.com/join/GWDGce8m): install Nerpa through Apple's TestFlight app
+- [Feedback by email](mailto:olexandrandrichuk@gmail.com?subject=Nerpa%20feedback): olexandrandrichuk@gmail.com
+
+## What it does today
+
+- iPhone Today dashboard with hydration progress, quick-add water (100 / 250 / 500 ml), medication doses, and recent activity
+- Medication schedules with Taken, Snooze, and Skip from local notifications
+- Optional hydration reminders from the last logged drink, with intervals, quiet hours, and a midday break
+- Monthly calendar with daily logs
+- Appearance presets
+- Local JSON export and delete-all-data
+- Apple Watch: progress rings, quick-add water, Digital Crown custom amounts, today's doses with Taken and Skip
+- iPhone widgets: Today (medium, large), Hydration (small), Medications (small); widgets display progress, logging happens in the app, on Apple Watch, or from hydration reminder actions (+100 / +250 / +500 ml)
+- Apple Watch accessory widgets (circular, corner, rectangular, inline)
+
+## Privacy
+
+- No third-party app dependencies or tracking SDKs
+- Current privacy manifest declares no collected data types
+- Data is stored locally on device
+- Paired iPhone and Apple Watch exchange records with WatchConnectivity when delivery occurs
+- No iCloud sync in the current release
+- HealthKit is optional: write water logged in Nerpa, read water from other apps to display beside Nerpa entries
+- [Privacy policy](/privacy/)
+- [Terms of use](/terms/)
+- [Support](/support/) — also in Russian (/ru/support/), Ukrainian (/uk/support/) and Polish (/pl/support/)
+
+## Not claimed
+
+Nerpa does not provide medical advice, diagnosis, treatment, AI coaching, automatic dose verification, or guaranteed health outcomes.
+
+## Localizations
+
+English, Russian, Ukrainian, and Polish.
