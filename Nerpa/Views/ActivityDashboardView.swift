@@ -59,7 +59,7 @@ struct ActivityDashboardView: View {
         }
     }
 
-    private func metricBlock(title: String, value: String, percent: Int?, progress: Double, tint: Color, extra: String?) -> some View {
+    private func metricBlock(title: LocalizedStringKey, value: String, percent: Int?, progress: Double, tint: Color, extra: String?) -> some View {
         VStack(alignment: .leading, spacing: 4) {
             HStack {
                 Text(title).font(.headline).foregroundStyle(tint)
