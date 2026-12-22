@@ -9,61 +9,64 @@ struct HistoryView: View {
 
     var body: some View {
         let days = monthDays()
-        VStack(spacing: 12) {
-            HStack {
-                Button { shiftMonth(-1) } label: {
-                    Image(systemName: "chevron.left")
+        let weekdays = weekdaySymbols()
+        ScrollView {
+            VStack(spacing: 12) {
+                HStack {
+                    Button { shiftMonth(-1) } label: {
+                        Image(systemName: "chevron.left")
+                    }
+                    .accessibilityLabel("Previous month")
+                    Spacer()
+                    Text(month.formatted(.dateTime.month(.wide).year()))
+                        .font(.headline)
+                    Spacer()
+                    Button { shiftMonth(1) } label: {
+                        Image(systemName: "chevron.right")
+                    }
+                    .accessibilityLabel("Next month")
+                    .disabled(calendar.isDate(month, equalTo: Date(), toGranularity: .month))
                 }
-                .accessibilityLabel("Previous month")
-                Spacer()
-                Text(month.formatted(.dateTime.month(.wide).year()))
-                    .font(.headline)
-                Spacer()
-                Button { shiftMonth(1) } label: {
-                    Image(systemName: "chevron.right")
-                }
-                .accessibilityLabel("Next month")
-                .disabled(calendar.isDate(month, equalTo: Date(), toGranularity: .month))
-            }
-            .padding(.horizontal)
+                .padding(.horizontal)
 
-            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 4), count: 7), spacing: 8) {
-                ForEach(weekdaySymbols(), id: \.self) { symbol in
-                    Text(symbol)
-                        .font(.caption.weight(.semibold))
-                        .foregroundStyle(.secondary)
-                        .frame(maxWidth: .infinity)
-                }
-                ForEach(Array(days.enumerated()), id: \.offset) { _, day in
-                    if let day {
-                        let summary = model.summary(for: day)
-                        NavigationLink {
-                            DayLogView(day: day)
-                        } label: {
-                            CalendarDayCell(day: day, summary: summary, isToday: calendar.isDateInToday(day), preset: model.appearancePreset)
+                LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 4), count: 7), spacing: 8) {
+                    ForEach(-weekdays.count..<0, id: \.self) { i in
+                        Text(weekdays[weekdays.count + i])
+                            .font(.caption.weight(.semibold))
+                            .foregroundStyle(.secondary)
+                            .frame(maxWidth: .infinity)
+                    }
+                    ForEach(Array(days.enumerated()), id: \.offset) { _, day in
+                        if let day {
+                            let summary = model.summary(for: day)
+                            NavigationLink {
+                                DayLogView(day: day)
+                            } label: {
+                                CalendarDayCell(day: day, summary: summary, isToday: calendar.isDateInToday(day), preset: model.appearancePreset)
+                            }
+                            .buttonStyle(.plain)
+                        } else {
+                            Color.clear.frame(height: 44)
                         }
-                        .buttonStyle(.plain)
-                    } else {
-                        Color.clear.frame(height: 44)
                     }
                 }
-            }
-            .padding(.horizontal)
+                .padding(.horizontal)
 
-            HStack(spacing: 16) {
-                Label("Drink logged", systemImage: "circle.fill")
-                    .foregroundStyle(model.appearancePreset.waterEnd)
-                Label("Dose taken", systemImage: "circle.fill")
-                    .foregroundStyle(model.appearancePreset.medsEnd)
+                HStack(spacing: 16) {
+                    Label("Drink logged", systemImage: "circle.fill")
+                        .foregroundStyle(model.appearancePreset.waterEnd)
+                    Label("Dose taken", systemImage: "circle.fill")
+                        .foregroundStyle(model.appearancePreset.medsEnd)
+                }
+                .font(.caption)
+                .foregroundStyle(.secondary)
+                .padding(.horizontal)
+                .frame(maxWidth: .infinity, alignment: .leading)
             }
-            .font(.caption)
-            .foregroundStyle(.secondary)
-            .padding(.horizontal)
-            .frame(maxWidth: .infinity, alignment: .leading)
-
-            Spacer()
+            .padding(.top, 8)
+            .frame(maxWidth: 560)
+            .frame(maxWidth: .infinity)
         }
-        .padding(.top, 8)
         .themedBackground(model.appearancePreset)
         .navigationTitle("Calendar")
         .navigationBarTitleDisplayMode(.inline)

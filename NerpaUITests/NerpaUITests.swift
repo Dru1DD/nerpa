@@ -78,7 +78,7 @@ final class NerpaUITests: XCTestCase {
 
     func testMarkMedicationTakenUpdatesStatus() {
         createMedication(named: "Vitamin D")
-        app.navigationBars.buttons.element(boundBy: 0).tap()  // back to dashboard
+        app.buttons["BackButton"].tap()  // back to dashboard
         let taken = app.buttons["dose-taken-Vitamin D"]
         XCTAssertTrue(taken.waitForExistence(timeout: 3))
         taken.tap()
@@ -164,10 +164,18 @@ final class NerpaUITests: XCTestCase {
         app.alerts.buttons["Save"].tap()
         XCTAssertTrue(app.buttons["quick-add-330"].waitForExistence(timeout: 3))
 
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.buttons["BackButton"].tap()
         XCTAssertFalse(app.buttons["add-water-250"].exists)
         app.buttons["add-water-330"].tap()
         waitForValue("hydration-total", containing: "0.33 / 2.50 L")
+    }
+
+    func testCalendarShowsAllWeekdays() {
+        app.buttons["Calendar"].tap()
+        // en_US headers are S M T W T F S: repeated letters must not collapse.
+        XCTAssertTrue(app.staticTexts["W"].waitForExistence(timeout: 3))
+        XCTAssertEqual(app.staticTexts.matching(NSPredicate(format: "label == 'T'")).count, 2)
+        XCTAssertEqual(app.staticTexts.matching(NSPredicate(format: "label == 'S'")).count, 2)
     }
 
     func testOpenActivityDashboard() {

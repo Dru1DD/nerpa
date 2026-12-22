@@ -47,6 +47,8 @@ struct OnboardingView: View {
             .padding(.bottom, 12)
             .accessibilityIdentifier("onboarding-continue")
         }
+        .frame(maxWidth: 560)
+        .frame(maxWidth: .infinity)
         .background(background.ignoresSafeArea())
         .sensoryFeedback(.selection, trigger: step)
         .sensoryFeedback(.success, trigger: finished)

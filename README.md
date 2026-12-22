@@ -11,6 +11,8 @@ The app uses only Apple frameworks: SwiftUI, SwiftData, HealthKit, WidgetKit, Wa
 
 ## Running
 
+Release builds need Xcode 27.1+ so the app fills the iPhone Duo display.
+
 Requirements: Xcode 26+, the iOS 26 simulator, and the watchOS 26 simulator (`xcodebuild -downloadPlatform watchOS`).
 
 ```sh
