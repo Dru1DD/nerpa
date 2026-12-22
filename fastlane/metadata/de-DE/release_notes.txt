@@ -1,2 +1,2 @@
-• Nerpa gibt es jetzt auf Deutsch.
-• Kleine Verbesserungen und Fehlerbehebungen.
+• Für iPhone Duo angepasst: zwei Spalten auf „Heute“ bei aufgeklapptem Gerät.
+• Fehlende Wochentage im Kalender sind wieder da.

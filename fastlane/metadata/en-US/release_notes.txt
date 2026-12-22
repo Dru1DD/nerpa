@@ -1,2 +1,2 @@
-• Nerpa now speaks German.
-• Small fixes and improvements.
+• Made for iPhone Duo: two columns on Today when the phone is open.
+• Fixed the missing Thursday and Saturday headers in Calendar.
