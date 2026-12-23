@@ -4,6 +4,8 @@ import SwiftUI
 struct DashboardView: View {
     @Environment(AppModel.self) private var model
     @State private var sheet: Sheet?
+    /// Room for two columns, e.g. the open iPhone Duo held wide.
+    @State private var isWide = false
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private enum Sheet: Identifiable {
@@ -23,12 +25,24 @@ struct DashboardView: View {
 
     var body: some View {
         NavigationStack {
-            List {
-                hydrationSection
-                if model.caloriesEnabled { caloriesSection }
-                medicationsSection
-                activitySection
+            // The first List stays in place across fold/unfold; only the second one comes and goes.
+            HStack(spacing: 0) {
+                List {
+                    hydrationSection
+                    if model.caloriesEnabled { caloriesSection }
+                    if !isWide {
+                        medicationsSection
+                        activitySection
+                    }
+                }
+                if isWide {
+                    List {
+                        medicationsSection
+                        activitySection
+                    }
+                }
             }
+            .onGeometryChange(for: Bool.self) { $0.size.width >= 700 } action: { isWide = $0 }
             .themedBackground(model.appearancePreset)
             .navigationTitle("Today")
             .toolbar {

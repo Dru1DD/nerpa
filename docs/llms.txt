@@ -1,12 +1,12 @@
 # Nerpa: Pill & Water Reminder
 
-> Water tracker and medication reminders for iPhone and Apple Watch. Currently in TestFlight beta.
+> Water tracker and medication reminders for iPhone and Apple Watch. Free on the App Store.
 
 Nerpa is a lightweight daily health tracker for iPhone and Apple Watch. It brings water tracking and medication reminders together so logging a drink or marking a dose takes a couple of seconds.
 
-## Try it
+## Get it
 
-- [TestFlight beta](https://testflight.apple.com/join/GWDGce8m): install Nerpa through Apple's TestFlight app
+- [Nerpa on the App Store](https://apps.apple.com/app/nerpa-pill-water-reminder/id6812902643): free, requires iOS 18 or later
 - [Feedback by email](mailto:olexandrandrichuk@gmail.com?subject=Nerpa%20feedback): olexandrandrichuk@gmail.com
 
 ## What it does today
@@ -31,7 +31,7 @@ Nerpa is a lightweight daily health tracker for iPhone and Apple Watch. It bring
 - HealthKit is optional: write water logged in Nerpa, read water from other apps to display beside Nerpa entries
 - [Privacy policy](/privacy/)
 - [Terms of use](/terms/)
-- [Support](/support/) — also in Russian (/ru/support/), Ukrainian (/uk/support/) and Polish (/pl/support/)
+- [Support](/support/) — also in German (/de/support/), Polish (/pl/support/), Russian (/ru/support/) and Ukrainian (/uk/support/)
 
 ## Not claimed
 
@@ -39,4 +39,4 @@ Nerpa does not provide medical advice, diagnosis, treatment, AI coaching, automa
 
 ## Localizations
 
-English, Russian, Ukrainian, and Polish.
+English, German, Polish, Russian, and Ukrainian.

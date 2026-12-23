@@ -1,2 +1,2 @@
-• Nerpa jest teraz dostępna po niemiecku.
-• Drobne poprawki i ulepszenia.
+• Obsługa iPhone Duo: dwie kolumny na ekranie „Dziś” po rozłożeniu telefonu.
+• Przywrócone brakujące dni tygodnia w kalendarzu.
